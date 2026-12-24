@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#5146e5">
+  <meta name="description" content="Hindi ke madhyam se English aur German seekhein — speak, listen and practise every day.">
+  <title>LingoSetu — Learn English & German</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LingoSetu home"><span class="brandmark">लि</span><span><b>LingoSetu</b><small>Learn · Speak · Connect</small></span></a>
+    <button id="installBtn" class="install hidden" type="button">Install app</button>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL LANGUAGE COMPANION</p>
+        <h1>भाषा सीखो।<br><span>आत्मविश्वास से बोलो।</span></h1>
+        <p class="sub">Hindi से English और German सीखने की रोज़ाना practice.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span>EN</span><span>DE</span><span>हि</span></div>
+    </section>
+
+    <section class="stats" aria-label="Your progress">
+      <div class="stat"><strong id="learnedCount">0</strong><span>सीखे हुए शब्द</span></div>
+      <div class="stat"><strong id="sessionCount">0</strong><span>आज सही जवाब</span></div>
+      <div class="stat"><strong id="streakCount">0</strong><span>दिन की streak</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">CHOOSE YOUR COURSE</p><h2>आज क्या सीखना है?</h2></div><span class="level-pill">Starter · A0–A1</span></div>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button class="lang active" data-lang="en" type="button"><span>🇬🇧</span><b>English</b><small>Hindi → English</small></button>
+        <button class="lang" data-lang="de" type="button"><span>🇩🇪</span><b>German</b><small>Hindi → German</small></button>
+      </div>
+      <div class="lesson-meta"><span id="lessonLabel">Lesson 1 · Everyday basics</span><span id="cardPosition">1 / 12</span></div>
+      <div class="progress-track"><div id="progressFill"></div></div>
+
+      <article class="study-card">
+        <span class="card-kicker">इसका अनुवाद बोलें</span>
+        <h3 id="hindiWord">नमस्ते</h3>
+        <p class="hint" id="promptHint">माइक दबाकर या नीचे लिखकर जवाब दें।</p>
+        <div class="answer-area">
+          <label class="sr-only" for="answerInput">अपना जवाब लिखें</label>
+          <input id="answerInput" autocomplete="off" placeholder="अपना जवाब यहाँ लिखें…" />
+          <button id="checkBtn" class="primary" type="button">जवाब जाँचें</button>
+        </div>
+        <div class="actions">
+          <button id="micBtn" class="secondary" type="button">🎙️ बोलकर जवाब</button>
+          <button id="listenBtn" class="secondary" type="button">🔊 सही उच्चारण</button>
+          <button id="revealBtn" class="text-button" type="button">उत्तर देखें</button>
+        </div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+        <div id="answerReveal" class="answer-reveal hidden">
+          <span class="answer-label">सही जवाब</span>
+          <strong id="targetAnswer"></strong>
+          <p id="exampleLine"></p>
+        </div>
+        <div class="card-nav">
+          <button id="skipBtn" class="secondary" type="button">बाद में</button>
+          <button id="nextBtn" class="primary" type="button" disabled>अगला सवाल →</button>
+        </div>
+      </article>
+      <p class="privacy-note">आपकी शुरुआती progress इसी डिवाइस में सेव होती है। कोई account जरूरी नहीं।</p>
+    </section>
+
+    <section class="tips-grid">
+      <article class="tip"><span>🎧</span><div><b>सुनो और दोहराओ</b><p>Audio सुनकर शब्द दोहराने की आदत बनाओ।</p></div></article>
+      <article class="tip"><span>🧠</span><div><b>छोटी daily practice</b><p>रोज़ 10 मिनट लगातार सीखना बेहतर है।</p></div></article>
+      <article class="tip"><span>🗣️</span><div><b>बोलने की practice</b><p>गलती सीखने का हिस्सा है — दोबारा कोशिश करो।</p></div></article>
+    </section>
+    <footer>LINGOSETU · A learning project in progress <span>Made for Hindi learners</span></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
